@@ -5,6 +5,7 @@ import TiltCard from '../ui/TiltCard'
 import {
   achievements,
   certifications,
+  codingProfiles,
   languages,
   volunteering,
 } from '../../data/content'
@@ -28,6 +29,36 @@ export default function Achievements() {
               </div>
               <h3 className="mt-3 text-lg text-ink">{a.title}</h3>
               <p className="mt-2 text-sm text-ink-dim">{a.detail}</p>
+            </TiltCard>
+          </Reveal>
+        ))}
+      </div>
+
+      {/* coding profiles */}
+      <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2">
+        {codingProfiles.map((cp, i) => (
+          <Reveal key={cp.platform} delay={i * 0.08}>
+            <TiltCard className="flex h-full flex-col justify-between p-6">
+              <div>
+                <div className="flex items-center justify-between gap-3">
+                  <span className="eyebrow">{cp.platform}</span>
+                  <span className="font-mono text-xs text-accent">{cp.rating}</span>
+                </div>
+                <div className="mt-3 flex items-baseline justify-between gap-4">
+                  <h3 className="text-lg text-ink">{cp.solved}</h3>
+                  <span className="font-mono text-xs text-ink-faint">@{cp.handle}</span>
+                </div>
+                <p className="mt-2 text-sm text-ink-dim">{cp.highlight}</p>
+              </div>
+              <a
+                href={cp.url}
+                target="_blank"
+                rel="noreferrer"
+                data-cursor="pointer"
+                className="link-underline mt-5 w-fit font-mono text-xs uppercase tracking-widest text-ink hover:text-accent"
+              >
+                View profile ↗
+              </a>
             </TiltCard>
           </Reveal>
         ))}

@@ -75,7 +75,7 @@ export default function Navbar() {
               data-cursor="pointer"
               className="rounded-full border border-line px-4 py-1.5 font-mono text-xs uppercase tracking-widest text-ink transition-colors hover:border-accent hover:text-accent"
             >
-              Résumé
+              Resume
             </a>
           </li>
         </ul>
@@ -138,9 +138,23 @@ export default function Navbar() {
                   href={site.resume}
                   target="_blank"
                   rel="noreferrer"
-                  className="block py-3 font-mono text-sm uppercase tracking-widest text-accent"
+                  className="flex items-center gap-2 py-3 font-mono text-sm uppercase tracking-widest text-accent"
                 >
-                  Résumé ↗
+                  Resume
+                  <svg
+                    width="12"
+                    height="12"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 17 17 7" />
+                    <path d="M8 7h9v9" />
+                  </svg>
                 </a>
               </li>
             </ul>

@@ -10,7 +10,7 @@ export const site = {
     'I build practical, usable web products end to end — and research applied ML on the side.',
   location: 'Chennai, India',
 
-  email: 'ambrishs.aids2023@citchennai.net',
+  email: '10d.ambrish.s.2376@gmail.com',
   phone: '+91 73973 01671',
 
   // Path is relative to /public. Cropped to 4:5 to match the hero portrait frame.

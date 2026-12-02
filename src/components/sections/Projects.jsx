@@ -10,6 +10,15 @@ const GitHubIcon = () => (
   </svg>
 )
 
+const ExternalIcon = () => (
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+    <path d="M15 3h6v6" />
+    <path d="M10 14 21 3" />
+  </svg>
+)
+
+
 export default function Projects() {
   return (
     <Section id="projects">
@@ -39,17 +48,31 @@ export default function Projects() {
                 ))}
               </ul>
 
-              {p.link && (
-                <a
-                  href={p.link}
-                  target="_blank"
-                  rel="noreferrer"
-                  data-cursor="pointer"
-                  className="mt-6 inline-flex w-fit items-center gap-2 rounded-full border border-line px-4 py-2 font-mono text-xs uppercase tracking-widest text-ink transition-colors hover:border-accent hover:text-accent"
-                >
-                  <GitHubIcon /> View Repo
-                </a>
-              )}
+              <div className="mt-6 flex flex-wrap items-center gap-2">
+                {p.link && (
+                  <a
+                    href={p.link}
+                    target="_blank"
+                    rel="noreferrer"
+                    data-cursor="pointer"
+                    className="inline-flex w-fit items-center gap-2 rounded-full border border-line px-4 py-2 font-mono text-xs uppercase tracking-widest text-ink transition-colors hover:border-accent hover:text-accent"
+                  >
+                    <GitHubIcon /> View Repo
+                  </a>
+                )}
+
+                {p.liveLink && (
+                  <a
+                    href={p.liveLink}
+                    target="_blank"
+                    rel="noreferrer"
+                    data-cursor="pointer"
+                    className="inline-flex w-fit items-center gap-2 rounded-full border border-line px-4 py-2 font-mono text-xs uppercase tracking-widest text-ink transition-colors hover:border-accent hover:text-accent"
+                  >
+                    <ExternalIcon /> Live Demo
+                  </a>
+                )}
+              </div>
             </TiltCard>
           </Reveal>
         ))}
