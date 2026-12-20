@@ -221,6 +221,14 @@ export const freelanceProjects = [
     liveLink: 'https://www.vokoclub.in',
     repoLink: null,
   },
+  {
+    name: 'CLUB SZN',
+    blurb:
+      'Event booking platform for a Chennai social community. Members can browse events, book tickets, and pay via UPI. Organizers use a dashboard to verify payments and scan QR tickets at the door.',
+    stack: ['Next.js', 'TypeScript', 'Supabase'],
+    liveLink: 'https://clubszn.in',
+    repoLink: null,
+  },
 ]
 
 export const codingProfiles = [
